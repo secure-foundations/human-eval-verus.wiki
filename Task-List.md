@@ -12,9 +12,9 @@
 - [x] 009 - jaylorch
 - [ ] 010
 - [x] 011 - jaylorch
-- [x] 012 - WeetHet
+- [ ] 012 - WeetHet
 - [ ] 013 - ahuoguo (help is appreciated!)
-- [x] 014 - WeetHet
+- [ ] 014 - WeetHet
 - [ ] 015 - amarshah1 (with Elanor and Yi)
 - [ ] 016
 - [ ] 017
@@ -34,23 +34,23 @@
 - [ ] 031
 - [ ] 032
 - [x] 033 - jaylorch
-- [x] 034 - WeetHet
-- [x] 035 - WeetHet
+- [ ] 034 - WeetHet
+- [ ] 035 - WeetHet
 - [ ] 036
-- [x] 037 - WeetHet
+- [ ] 037 - WeetHet
 - [ ] 038
 - [ ] 039
 - [ ] 040
 - [ ] 041
 - [x] 042 - jaylorch
-- [x] 043 - WeetHet
+- [ ] 043 - WeetHet
 - [ ] 044
 - [x] 045 - jaylorch
 - [ ] 046
 - [ ] 047
 - [x] 048 - jaylorch
-- [x] 049 - WeetHet
-- [x] 050 - WeetHet
+- [ ] 049 - WeetHet
+- [ ] 050 - WeetHet
 - [ ] 051
 - [x] 052 - jaylorch
 - [x] 053 - edwin1729
