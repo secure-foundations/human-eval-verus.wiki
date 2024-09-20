@@ -15,7 +15,7 @@
 - [ ] 012 - WeetHet
 - [ ] 013 - ahuoguo (help is appreciated!)
 - [ ] 014 - WeetHet
-- [ ] 015 - amarshah1 (with Elanor and Yi)
+- [x] 015 - amarshah1 (with Elanor and Yi)
 - [ ] 016
 - [ ] 017
 - [ ] 018
@@ -25,7 +25,7 @@
 - [ ] 022
 - [x] 023 - jaylorch
 - [x] 024 - ahuoguo
-- [ ] 025
+- [ ] 025 - amarshah1
 - [ ] 026
 - [ ] 027
 - [ ] 028
