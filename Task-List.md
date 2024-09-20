@@ -10,7 +10,7 @@
 - [ ] 007 - edwin1729
 - [x] 008 - parno
 - [x] 009 - jaylorch
-- [ ] 010
+- [ ] 010 - elanortang
 - [x] 011 - jaylorch
 - [ ] 012 - WeetHet
 - [ ] 013 - ahuoguo (help is appreciated!)
@@ -28,10 +28,10 @@
 - [ ] 025 - amarshah1
 - [ ] 026
 - [ ] 027
-- [ ] 028
+- [ ] 028 - elanortang
 - [ ] 029
 - [x] 030 - jaylorch
-- [ ] 031
+- [ ] 031 - elanortang
 - [ ] 032
 - [x] 033 - jaylorch
 - [ ] 034 - WeetHet
