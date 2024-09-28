@@ -51,7 +51,7 @@
 - [x] 048 - jaylorch
 - [ ] 049 - WeetHet
 - [ ] 050 - WeetHet
-- [ ] 051 - MRHMisu
+- [x] 051 - MRHMisu
 - [x] 052 - jaylorch
 - [x] 053 - edwin1729
 - [ ] 054 - edwin1729
@@ -66,7 +66,7 @@
 - [x] 063 - edwin1729
 - [x] 064 - edwin1729
 - [ ] 065 - MRHMisu
-- [ ] 066 - MRHMisu
+- [x] 066 - MRHMisu
 - [ ] 067
 - [ ] 068 - edwin1729
 - [ ] 069 - MRHMisu
@@ -82,7 +82,7 @@
 - [ ] 079
 - [ ] 080 - WeetHet
 - [ ] 081
-- [ ] 082 - MRHMisu
+- [x] 082 - MRHMisu
 - [ ] 083
 - [ ] 084
 - [ ] 085
