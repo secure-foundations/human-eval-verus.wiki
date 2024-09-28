@@ -6,7 +6,7 @@
 - [x] 003 - jaylorch (003a), jaybosamiya (003b), jaylorch (003c)
 - [x] 004 - jaylorch
 - [x] 005 - parno
-- [ ] 006
+- [ ] 006 - amarshah1
 - [ ] 007 - edwin1729
 - [x] 008 - parno
 - [x] 009 - jaylorch
