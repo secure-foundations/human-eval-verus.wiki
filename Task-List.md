@@ -25,7 +25,7 @@
 - [ ] 022
 - [x] 023 - jaylorch
 - [x] 024 - ahuoguo
-- [ ] 025 - amarshah1
+- [x] 025 - amarshah1
 - [x] 026 - MRHMisu
 - [x] 027 - MRHMisu
 - [ ] 028 - elanortang
