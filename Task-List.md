@@ -17,7 +17,7 @@
 - [ ] 014 - WeetHet
 - [x] 015 - amarshah1 (with Elanor and Yi)
 - [ ] 016 - (missing specification for case folding)
-- [ ] 017
+- [ ] 017 - zhengyao-lin
 - [x] 018 - amarshah1
 - [ ] 019
 - [ ] 020
