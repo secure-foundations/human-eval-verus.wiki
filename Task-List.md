@@ -6,7 +6,7 @@
 - [x] 003 - jaylorch (003a), jaybosamiya (003b), jaylorch (003c)
 - [x] 004 - jaylorch
 - [x] 005 - parno
-- [ ] 006 - zhengyao-lin
+- [x] 006 - zhengyao-lin
 - [ ] 007 - edwin1729
 - [x] 008 - parno
 - [x] 009 - jaylorch
@@ -17,7 +17,7 @@
 - [ ] 014 - WeetHet
 - [x] 015 - amarshah1 (with Elanor and Yi)
 - [ ] 016 - (missing specification for case folding)
-- [ ] 017 - zhengyao-lin
+- [x] 017 - zhengyao-lin
 - [x] 018 - amarshah1
 - [ ] 019
 - [ ] 020
