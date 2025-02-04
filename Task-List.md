@@ -13,7 +13,7 @@
 - [ ] 010 - elanortang
 - [x] 011 - jaylorch
 - [ ] 012 - WeetHet
-- [ ] 013 - ahuoguo (help is appreciated!)
+- [ ] 013 - ahuoguo
 - [ ] 014 - WeetHet
 - [x] 015 - amarshah1 (with Elanor and Yi)
 - [ ] 016 - (missing specification for case folding)
