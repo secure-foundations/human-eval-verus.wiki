@@ -12,15 +12,15 @@
 - [x] 009 - jaylorch
 - [ ] 010 - elanortang
 - [x] 011 - jaylorch
-- [ ] 012 - WeetHet
+- [x] 012 - WeetHet
 - [ ] 013 - ahuoguo
-- [ ] 014 - WeetHet
+- [x] 014 - WeetHet
 - [x] 015 - amarshah1 (with Elanor and Yi)
 - [ ] 016 - (missing specification for case folding)
 - [x] 017 - zhengyao-lin
 - [x] 018 - amarshah1
 - [ ] 019
-- [ ] 020 - R-Peleg
+- [x] 020 - R-Peleg
 - [ ] 021
 - [ ] 022
 - [x] 023 - jaylorch
@@ -34,8 +34,8 @@
 - [ ] 031 - elanortang
 - [ ] 032
 - [x] 033 - jaylorch
-- [ ] 034 - WeetHet
-- [ ] 035 - WeetHet
+- [x] 034 - WeetHet
+- [x] 035 - WeetHet
 - [ ] 036
 - [ ] 037 - WeetHet
 - [ ] 038
@@ -43,18 +43,18 @@
 - [ ] 040
 - [ ] 041
 - [x] 042 - jaylorch
-- [ ] 043 - WeetHet
+- [x] 043 - WeetHet
 - [ ] 044
 - [x] 045 - jaylorch
 - [ ] 046
 - [ ] 047
 - [x] 048 - jaylorch
-- [ ] 049 - WeetHet
-- [ ] 050 - WeetHet
+- [x] 049 - WeetHet
+- [x] 050 - WeetHet
 - [x] 051 - MRHMisu
 - [x] 052 - jaylorch
 - [x] 053 - edwin1729
-- [ ] 054 - edwin1729
+- [x] 054 - edwin1729
 - [x] 055 - edwin1729
 - [x] 056 - edwin1729
 - [x] 057 - edwin1729
@@ -68,19 +68,19 @@
 - [ ] 065 - MRHMisu
 - [x] 066 - MRHMisu
 - [ ] 067
-- [ ] 068 - edwin1729
+- [x] 068 - edwin1729
 - [ ] 069 - MRHMisu
-- [ ] 070 - edwin1729
+- [x] 070 - edwin1729
 - [ ] 071
 - [ ] 072 - edwin1729
-- [ ] 073 - edwin1729
-- [ ] 074 - edwin1729
-- [ ] 075 - edwin1729
-- [ ] 076 - edwin1729
+- [x] 073 - edwin1729
+- [x] 074 - edwin1729
+- [x] 075 - edwin1729
+- [x] 076 - edwin1729
 - [ ] 077 - edwin1729
 - [ ] 078
 - [ ] 079
-- [ ] 080 - WeetHet
+- [x] 080 - WeetHet
 - [ ] 081
 - [x] 082 - MRHMisu
 - [ ] 083
@@ -134,9 +134,9 @@
 - [ ] 131
 - [ ] 132
 - [ ] 133
-- [ ] 134 - edwin1729
+- [x] 134 - edwin1729
 - [ ] 135 - WeetHet
-- [ ] 136 - edwin1729
+- [x] 136 - edwin1729
 - [ ] 137
 - [ ] 138 - WeetHet
 - [x] 139 - amarshah1
