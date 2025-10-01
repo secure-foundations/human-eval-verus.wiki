@@ -92,12 +92,12 @@
 - [ ] 089
 - [ ] 090 - SSSPigeon
 - [ ] 091
-- [ ] 092 - JakeGinesin
+- [x] 092 - JakeGinesin
 - [ ] 093
-- [ ] 094 - JakeGinesin
+- [x] 094 - JakeGinesin
 - [ ] 095
 - [ ] 096
-- [ ] 097 - SSSPigeon
+- [x] 097 - SSSPigeon (with JakeGinesin)
 - [ ] 098 - WeetHet
 - [ ] 099
 - [ ] 100 - WeetHet
