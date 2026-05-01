@@ -40,14 +40,14 @@
 - [ ] 037 - WeetHet
 - [ ] 038
 - [ ] 039
-- [ ] 040
+- [x] 040 - ricostynha1
 - [ ] 041
 - [x] 042 - jaylorch
 - [x] 043 - WeetHet
 - [ ] 044
 - [x] 045 - jaylorch
-- [ ] 046
-- [ ] 047
+- [x] 046 - ricostynha1
+- [x] 047 - ricostynha1
 - [x] 048 - jaylorch
 - [x] 049 - WeetHet
 - [x] 050 - WeetHet
@@ -120,8 +120,8 @@
 - [ ] 117
 - [ ] 118
 - [ ] 119
-- [ ] 120
-- [ ] 121
+- [X] 120 - ricostynha1
+- [X] 121 - ricostynha1
 - [ ] 122
 - [ ] 123
 - [ ] 124
