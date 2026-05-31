@@ -96,7 +96,7 @@
 - [ ] 093
 - [x] 094 - JakeGinesin
 - [ ] 095
-- [ ] 096
+- [x] 096 - ricostynha1
 - [x] 097 - SSSPigeon (with JakeGinesin)
 - [ ] 098 - WeetHet
 - [ ] 099
@@ -126,7 +126,7 @@
 - [ ] 123
 - [ ] 124
 - [ ] 125
-- [ ] 126
+- [x] 126 - ricostynha1
 - [ ] 127 - WeetHet
 - [ ] 128
 - [ ] 129 - amarshah1
