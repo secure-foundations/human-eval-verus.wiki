@@ -122,8 +122,8 @@
 - [ ] 119
 - [X] 120 - ricostynha1
 - [X] 121 - ricostynha1
-- [ ] 122 - emmasudo
-- [ ] 123
+- [X] 122 - emmasudo
+- [ ] 123 - emmasudo
 - [ ] 124
 - [ ] 125
 - [x] 126 - ricostynha1
