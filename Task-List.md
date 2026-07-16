@@ -29,7 +29,7 @@
 - [x] 026 - MRHMisu
 - [x] 027 - MRHMisu
 - [x] 028 - elanortang
-- [ ] 029
+- [ ] 029 - youjiaw
 - [x] 030 - jaylorch
 - [x] 031 - elanortang
 - [ ] 032
@@ -160,7 +160,7 @@
 - [ ] 157 - WeetHet
 - [ ] 158 - edwin1729
 - [ ] 159 - edwin1729
-- [ ] 160
+- [ ] 160 - youjiaw
 - [ ] 161 - WeetHet
 - [ ] 162 
 - [ ] 163 - WeetHet
