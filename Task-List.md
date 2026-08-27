@@ -10,7 +10,7 @@
 - [ ] 007 - edwin1729
 - [x] 008 - parno
 - [x] 009 - jaylorch
-- [ ] 010 - youjiaw
+- [x] 010 - youjiaw
 - [x] 011 - jaylorch
 - [x] 012 - WeetHet
 - [ ] 013 - ahuoguo
@@ -29,7 +29,7 @@
 - [x] 026 - MRHMisu
 - [x] 027 - MRHMisu
 - [x] 028 - elanortang
-- [ ] 029 - youjiaw
+- [x] 029 - youjiaw
 - [x] 030 - jaylorch
 - [x] 031 - elanortang
 - [ ] 032
@@ -160,7 +160,7 @@
 - [ ] 157 - WeetHet
 - [ ] 158 - edwin1729
 - [ ] 159 - edwin1729
-- [ ] 160 - youjiaw
+- [x] 160 - youjiaw
 - [ ] 161 - WeetHet
 - [ ] 162 
 - [ ] 163 - WeetHet
